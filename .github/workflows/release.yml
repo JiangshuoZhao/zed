@@ -8,6 +8,7 @@ on:
   push:
     tags:
     - v*
+  workflow_dispatch: # 添加这一行以支持手动触发
 jobs:
   run_tests_mac:
     if: (github.repository_owner == 'zed-industries' || github.repository_owner == 'zed-extensions')
